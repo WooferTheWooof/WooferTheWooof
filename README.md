@@ -9,7 +9,7 @@ Here is one project that I am really proud of:
 
 ### Socials Below
 📫 [Email](mailto:ivceball@gmail.com)
-💬 [Discord](https://discord.com/users/570661577041379358)
+💬 [Discord](https://discord.com/users/1553824907454971977)
 🐦 [Twitter](https://twitter.com/WooferThyWoof)  
 💼 [LinkedIn](https://linkedin.com/in/iaceball)
 
