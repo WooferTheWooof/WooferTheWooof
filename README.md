@@ -7,9 +7,6 @@ Here is one project that I am really proud of:
 
 - **Discord Bot** — This is a simple bot written in python that sources gifs from tenor using the specified search term.
 
-### Socials Below
-📫 [Email](mailto:ivceball@gmail.com)
-💬 [Discord](https://discord.com/users/1553824907454971977)
 
 
 ---
